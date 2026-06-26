@@ -1,6 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 export default {
-  darkMode: 'class', // Enable dark mode
+  darkMode: 'class',
   content: [
     "./index.html",
     "./src/**/*.{js,jsx,ts,tsx}",
@@ -8,29 +8,28 @@ export default {
   theme: {
     extend: {
       colors: {
-        // BACKGROUNDS (for divs, cards, sections)
-        'dark-base': '#0f0f1e',        // Main page background
-        'dark-surface': '#1a1a2e',     // Cards, modals, panels
-        'dark-hover': '#2d2d44',       // What it looks like on hover
+        // BACKGROUNDS
+        'cottage-base': '#18120d',
+        'cottage-surface': '#3d3731',
+        'cottage-hover': '#5a5450',
+        'cottage-border': '#7a7470',
+        'cottage-divider': '#4a4440',
         
-        // ACCENTS (for buttons, highlights, important stuff)
-        'accent-pink': '#ff6b9d',      // Main button color
-        'accent-purple': '#c77dff',    // Secondary button/highlights
-        'accent-purple-dark': '#9d4edd', // Darker purple buttons
+        // TEXT
+        'cottage-text': '#f5f1ed',
+        'cottage-text-secondary': '#d0cac4',
+        'cottage-text-muted': '#b8b1aa',
         
-        // BORDERS & DIVIDERS
-        'dark-border': '#4a4a6a',      // Border lines
-        'dark-divider': '#2d3d5c',     // Subtle dividers
+        // ACCENTS
+        'cottage-pink': '#f0a89c',
+        'cottage-purple': '#d4b8e8',
+        'cottage-purple-dark': '#c4a8dc',
         
-        // TEXT (for actual words)
-        'dark-text': '#e8e8f0',        // Main text
-        'dark-text-secondary': '#b0b0c0', // Dimmer text
-        'dark-text-muted': '#888899',  // Very dim text
-
-        'phase-prep': '#7ec8c2',           // Soft teal (fresh start)
-        'phase-dev': '#5b9ef5',            // Bright blue (active work)
-        'phase-qa': '#ffb347',             // Warm orange (testing)
-        'phase-post': '#ff6b9d',           // Pink (celebration/done)
+        // PHASES
+        'phase-prep': '#a8c9a8',
+        'phase-dev': '#b8d4e8',
+        'phase-qa': '#e8d4b8',
+        'phase-post': '#f0a89c',
       },
     },
   },

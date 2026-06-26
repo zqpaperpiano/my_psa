@@ -2,7 +2,9 @@ import React from 'react'
 
 const TimelinePage = () => {
   return (
-    <div>TimelinePage</div>
+    <div className="h-screen w-screen bg-dark-base">
+        HELLO
+    </div>
   )
 }
 
