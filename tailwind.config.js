@@ -1,12 +1,15 @@
 /** @type {import('tailwindcss').Config} */
 export default {
-  darkMode: 'class',
   content: [
     "./index.html",
     "./src/**/*.{js,jsx,ts,tsx}",
   ],
   theme: {
     extend: {
+      fontFamily: {
+        header: ['Playfair Display', 'serif'],
+        body: ['Quicksand', 'sans-serif'],
+      },
       colors: {
         // BACKGROUNDS
         'cottage-base': '#18120d',
